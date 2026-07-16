@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recreação Terra do Nunca</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <h2>🏰 Terra do Nunca</h2>
+
+            <ul>
+
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#programacao">Programação</a></li>
+                <li><a href="#contato">Agendar</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="overlay"></div>
+
+        <div class="hero-text">
+
+            <h1>Recreação Terra do Nunca</h1>
+
+            <p>
+                Transformando festas em momentos inesquecíveis!
+            </p>
+
+            <a href="#contato" class="btn">
+                Agende Agora
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+
+    <section class="sobre" id="sobre">
+
+        <h2>Quem Somos</h2>
+
+        <p>
+
+            Na Recreação Terra do Nunca levamos diversão, brincadeiras,
+            oficinas, gincanas e muita alegria para aniversários,
+            escolas, condomínios e eventos.
+
+            Nossa missão é proporcionar momentos inesquecíveis para
+            crianças e suas famílias.
+
+        </p>
+
+    </section>
+
+    <!-- PROGRAMAÇÃO -->
+
+    <section class="programacao" id="programacao">
+
+        <h2>Programação da Semana</h2>
+
+        <div class="cards">
+
+            <!-- Segunda -->
+
+            <div class="card">
+
+                <h3>🌞 Segunda</h3>
+
+                <ul>
+
+                    <li>🧁 Oficina de Cupcake</li>
+                    <li>🏃 Corrida em Equipe</li>
+                    <li>🍟 Batatinha Frita</li>
+                    <li>🧺 Piquenique</li>
+                    <li>📦 Adivinha na Caixa</li>
+                    <li>🎡 Roleta Maluca</li>
+                    <li>🐭 Corre Cutia</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Terça -->
+
+            <div class="card">
+
+                <h3>🌈 Terça</h3>
+
+                <ul>
+
+                    <li>🗺️ Caça ao Tesouro</li>
+                    <li>💃 Competição de Dança</li>
+                    <li>🙈 Burro Vendado</li>
+                    <li>🧺 Piquenique</li>
+                    <li>🏴‍☠️ Missão dos Piratas</li>
+                    <li>🎈 Balão no Calcanhar</li>
+                    <li>🎨 Pintura Bob Goods</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Quarta -->
+
+            <div class="card">
+
+                <h3>⭐ Quarta</h3>
+
+                <ul>
+
+                    <li>🏃 Circuito</li>
+                    <li>🥧 Torta na Cara</li>
+                    <li>🚩 Pega Bandeira</li>
+                    <li>🧺 Piquenique</li>
+                    <li>🧙 Mestre Mandou</li>
+                    <li>🌈 Caça às Cores</li>
+                    <li>🦈 Ilha dos Tubarões</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Quinta -->
+
+            <div class="card">
+
+                <h3>🎈 Quinta</h3>
+
+                <ul>
+
+                    <li>🤪 Cabelo Maluco</li>
+                    <li>🎨 Pintura Facial</li>
+                    <li>⚽ Passa a Bola</li>
+                    <li>🧺 Piquenique</li>
+                    <li>🍦 Oficina do Sorvete</li>
+                    <li>🧸 Oficina da Massinha</li>
+                    <li>⚽ Futebol</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Sexta -->
+
+            <div class="card">
+
+                <h3>🎉 Sexta</h3>
+
+                <ul>
+
+                    <li>🏃 Corrida no Saco</li>
+                    <li>🎣 Pescaria</li>
+                    <li>🧺 Piquenique</li>
+                    <li>🧁 Oficina de Cupcake</li>
+                    <li>🧽 Corrida da Esponja</li>
+                    <li>💦 Bexiga d'Água</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FORMULÁRIO -->
+
+    <section class="contato" id="contato">
+
+        <h2>Solicite um Orçamento</h2>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Seu nome"
+                required>
+
+            <input
+                type="tel"
+                id="telefone"
+                placeholder="Seu WhatsApp"
+                required>
+
+            <input
+                type="date"
+                id="data"
+                required>
+
+            <input
+                type="number"
+                id="criancas"
+                placeholder="Quantidade de crianças">
+
+            <textarea
+                id="obs"
+                rows="5"
+                placeholder="Observações"></textarea>
+
+            <button type="submit">
+                <i class="fa-brands fa-whatsapp"></i>
+                Enviar pelo WhatsApp
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- WHATSAPP -->
+
+    <a class="whatsapp"
+        href="https://wa.me/5511949435494"
+        target="_blank">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <footer>
+
+        <h3>🏰 Recreação Terra do Nunca</h3>
+
+        <p>
+            Diversão garantida para festas, escolas e eventos.
+        </p>
+
+        <p>
+            © 2026 - Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
